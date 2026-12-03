@@ -1,5 +1,18 @@
 [
     {
+        "id": 8624851,
+        "creation_date": "2026-11-25",
+        "company": "Amazon",
+        "role": "Machine Learning Engineer, L5 (SDE-2 equivalent)",
+        "yoe": 5,
+        "location": "Bangalore/India",
+        "interview_exp": "N/A",
+        "base": 66.0,
+        "total": 66.0,
+        "mapped_role": "Machine Learning Engineer, L5 (SDE-2 equivalent)",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
         "id": 8622212,
         "creation_date": "2026-11-23",
         "company": "Cashfree",
