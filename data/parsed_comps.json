@@ -1,5 +1,18 @@
 [
     {
+        "id": 8626811,
+        "creation_date": "2026-11-27",
+        "company": "Oracle",
+        "role": "Senior Platform Software Engineer",
+        "yoe": 6,
+        "location": "India",
+        "interview_exp": "N/A",
+        "base": 42.0,
+        "total": 60.0,
+        "mapped_role": "Senior Platform Software Engineer",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
         "id": 8624851,
         "creation_date": "2026-11-25",
         "company": "Amazon",
