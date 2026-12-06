@@ -1,5 +1,31 @@
 [
     {
+        "id": 8627557,
+        "creation_date": "2026-11-28",
+        "company": "Workindia",
+        "role": "SDE 3",
+        "yoe": 5,
+        "location": "Bangalore",
+        "interview_exp": "N/A",
+        "base": 46.0,
+        "total": 48.0,
+        "mapped_role": "SDE III",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
+        "id": 8627271,
+        "creation_date": "2026-11-28",
+        "company": "ThoughtSpot",
+        "role": "SMTS",
+        "yoe": 6,
+        "location": "India",
+        "interview_exp": "N/A",
+        "base": 63.0,
+        "total": 83.0,
+        "mapped_role": "MTS II",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
         "id": 8626811,
         "creation_date": "2026-11-27",
         "company": "Oracle",
