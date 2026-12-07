@@ -1,5 +1,18 @@
 [
     {
+        "id": 8628336,
+        "creation_date": "2026-11-29",
+        "company": "Quest ai",
+        "role": "Forward Deployed Engineer 3",
+        "yoe": 5,
+        "location": "Bangalore",
+        "interview_exp": "N/A",
+        "base": 43.0,
+        "total": 70.0,
+        "mapped_role": "Forward Deployed Engineer 3",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
         "id": 8627557,
         "creation_date": "2026-11-28",
         "company": "Workindia",
