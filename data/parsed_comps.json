@@ -1,5 +1,31 @@
 [
     {
+        "id": 8633861,
+        "creation_date": "2026-12-04",
+        "company": "Salesforce",
+        "role": "Associate Member of Technical Staff (AMTS)",
+        "yoe": 1,
+        "location": "Hyderabad/India",
+        "interview_exp": "https://leetcode.com/discuss/post/8633864/salesforce-amts-hyderabad-offer-by-anony-5ef9/",
+        "base": 15.0,
+        "total": 24.28,
+        "mapped_role": "Associate",
+        "mapped_yoe": "Entry (0-1)"
+    },
+    {
+        "id": 8633012,
+        "creation_date": "2026-12-03",
+        "company": "Cashfree",
+        "role": "SDE-2",
+        "yoe": 4,
+        "location": "Bangalore",
+        "interview_exp": "https://leetcode.com/discuss/post/8632069/cashfree-sde-2-interview-experience-back-2e09/",
+        "base": 26.0,
+        "total": 31.5,
+        "mapped_role": "SDE II",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
         "id": 8628336,
         "creation_date": "2026-11-29",
         "company": "Quest ai",
