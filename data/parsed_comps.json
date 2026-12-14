@@ -1,5 +1,31 @@
 [
     {
+        "id": 8637403,
+        "creation_date": "2026-12-07",
+        "company": "Meesho",
+        "role": "SDE-2",
+        "yoe": 4,
+        "location": "Bangalore",
+        "interview_exp": "https://leetcode.com/discuss/post/8635313/meesho-sde-2-interview-experience-backen-oroj/",
+        "base": 31.0,
+        "total": 41.0,
+        "mapped_role": "SDE II",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
+        "id": 8636470,
+        "creation_date": "2026-12-06",
+        "company": "Indium",
+        "role": "Backend Engineer",
+        "yoe": 6,
+        "location": "India",
+        "interview_exp": "N/A",
+        "base": 30.0,
+        "total": 30.0,
+        "mapped_role": "Backend Engineer",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
         "id": 8634572,
         "creation_date": "2026-12-04",
         "company": "Meesho (kiranaclub)",
