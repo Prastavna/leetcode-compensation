@@ -1,5 +1,31 @@
 [
     {
+        "id": 8641017,
+        "creation_date": "2026-12-09",
+        "company": "Indeed",
+        "role": "Software Engineer II / L2",
+        "yoe": 3,
+        "location": "Remote/WFH/Reporting to hyderabad",
+        "interview_exp": "https://leetcode.com/discuss/post/8641040/indeed-software-engineer-ii-l2-hyderabad-4s4p/",
+        "base": 38.1,
+        "total": 48.0,
+        "mapped_role": "Software Engineer II / L2",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
+        "id": 8640888,
+        "creation_date": "2026-12-09",
+        "company": "Jio platforms limited",
+        "role": "Software Development Engineer (SDE-1)",
+        "yoe": 0,
+        "location": "India",
+        "interview_exp": "N/A",
+        "base": 8.0,
+        "total": 8.0,
+        "mapped_role": "Software Development Engineer (SDE-1)",
+        "mapped_yoe": "Entry (0-1)"
+    },
+    {
         "id": 8637403,
         "creation_date": "2026-12-07",
         "company": "Meesho",
