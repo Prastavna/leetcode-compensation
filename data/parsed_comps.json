@@ -1,5 +1,18 @@
 [
     {
+        "id": 8641831,
+        "creation_date": "2026-12-10",
+        "company": "Bmw techworks india",
+        "role": "Senior Software Engineer (Backend Engineer SDE-2)",
+        "yoe": 6,
+        "location": "Bangalore/India",
+        "interview_exp": "N/A",
+        "base": 35.0,
+        "total": 40.5,
+        "mapped_role": "Senior Software Engineer (Backend Engineer SDE-2)",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
         "id": 8641017,
         "creation_date": "2026-12-09",
         "company": "Indeed",
