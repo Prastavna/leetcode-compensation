@@ -1,5 +1,44 @@
 [
     {
+        "id": 8651651,
+        "creation_date": "2026-12-17",
+        "company": "Uber",
+        "role": "SDE-2",
+        "yoe": 4,
+        "location": "India",
+        "interview_exp": "N/A",
+        "base": 49.4,
+        "total": 76.3,
+        "mapped_role": "SDE II",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
+        "id": 8651651,
+        "creation_date": "2026-12-17",
+        "company": "Rippling",
+        "role": "SDE-2",
+        "yoe": 4,
+        "location": "India",
+        "interview_exp": "N/A",
+        "base": 63.11,
+        "total": 77.1,
+        "mapped_role": "SDE II",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
+        "id": 8651119,
+        "creation_date": "2026-12-17",
+        "company": "Navi",
+        "role": "SDE-1",
+        "yoe": 0,
+        "location": "Bangalore/India",
+        "interview_exp": "N/A",
+        "base": 45.0,
+        "total": 45.0,
+        "mapped_role": "SDE I",
+        "mapped_yoe": "Entry (0-1)"
+    },
+    {
         "id": 8649424,
         "creation_date": "2026-12-16",
         "company": "Amazon",
