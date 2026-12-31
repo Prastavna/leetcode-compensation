@@ -1,5 +1,31 @@
 [
     {
+        "id": 8658605,
+        "creation_date": "2026-12-23",
+        "company": "Amazon",
+        "role": "Software Development Engineer II (SDE II, L5)",
+        "yoe": 3,
+        "location": "Hyderabad/India",
+        "interview_exp": "N/A",
+        "base": 43.0,
+        "total": 64.0,
+        "mapped_role": "Software Development Engineer II (SDE II, L5)",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
+        "id": 8657529,
+        "creation_date": "2026-12-22",
+        "company": "Airbnb",
+        "role": "G8",
+        "yoe": 0,
+        "location": "India",
+        "interview_exp": "N/A",
+        "base": 44.0,
+        "total": 94.0,
+        "mapped_role": "G8",
+        "mapped_yoe": "Entry (0-1)"
+    },
+    {
         "id": 8654171,
         "creation_date": "2026-12-19",
         "company": "Amazon",
