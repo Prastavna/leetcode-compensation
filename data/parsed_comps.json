@@ -1,5 +1,31 @@
 [
     {
+        "id": 8659775,
+        "creation_date": "2026-12-24",
+        "company": "Kotak Mahindra Bank",
+        "role": "SDE-2",
+        "yoe": 4,
+        "location": "India",
+        "interview_exp": "https://leetcode.com/discuss/post/8654171/amazon-sde-2-interview-experience-compen-dnou/",
+        "base": 45.8,
+        "total": 45.8,
+        "mapped_role": "SDE II",
+        "mapped_yoe": "Mid (2-6)"
+    },
+    {
+        "id": 8659426,
+        "creation_date": "2026-12-24",
+        "company": "Cisco",
+        "role": "Cloud Engineer (Grade 4)",
+        "yoe": 0,
+        "location": "Bangalore/India",
+        "interview_exp": "https://leetcode.com/discuss/post/8660960/cisco-cloud-engineer-grade-4-bangalore-d-z8r3/",
+        "base": 16.0,
+        "total": 19.26,
+        "mapped_role": "Cloud Engineer (Grade 4)",
+        "mapped_yoe": "Entry (0-1)"
+    },
+    {
         "id": 8658605,
         "creation_date": "2026-12-23",
         "company": "Amazon",
